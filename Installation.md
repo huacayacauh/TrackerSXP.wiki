@@ -13,9 +13,12 @@ _sudo apt-get install npm_
 
 
 Puis dans le dossier du serveur, entrez la commande :
-npm install
+
+_npm install_
+
 Et pour lancer le serveur, tapez la commande :
-node server.js
+
+_node server.js_
 
 
 # Windows
@@ -25,8 +28,11 @@ node js et npm : https://nodejs.org/en/download/
 
 dans le dossier du serveur
 ouvrir la console npm et faire :
-npm install 
+
+_npm install_
+ 
 pour lancer le serveur faire :
-node server.js
+
+_node server.js_
 
 
