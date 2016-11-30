@@ -1,0 +1,31 @@
+# SXP
+Nous avons effectué de nombreux testes afin de mettre en place un réseau P2P pur (i.e sans serveurs), cela c’est avéré impossible dans la pratique notamment à cause du NAT qui casse la connectivité de bout en bout. Mais aussi à cause des ports fermés par défaut sur les “boxes” des FAI.
+
+
+Nous avons dû introduire une nouvelle technologie au projet, uPnP. Cette utilisation se justifie par la nécessité d’avoir des ports ouvert afin que le protocole Jxta puisse fonctionner.
+Deux nouvelle librairie sont à ajouter au dossier /libs :
+teleal-common-1.0.13.jar
+weupnp-0.1.2.jar
+
+
+Suite à ces tests nous avons opté pour un serveur d’ip minimaliste récoltant les ip des utilisateurs de SXP afin de les redistribuer à tous les clients, ainsi chaque pair est visible par les autres pairs
+
+
+L’application SXP envoie/reçoit/met à jour le fichier d’adresses ip par le biais d’une classe Tracker 
+
+
+# Tracker
+
+
+
+
+# uPnP
+Une nouvelle classe voit le jour PortOpener, elle se situe dans network.utils
+
+
+# Serveur d’IP
+Au démarrage, l’application utilisateur envoie son adresse ip au serveur en utilisant la route http://”ip-serveur”/request/”ip-utilisateur 
+L’application SXP récupère en même temps la liste des ip des autres utilisateurs afin qu’elle s’y connecte
+
+
+Le serveur teste les adresses ip envoyés par les utilisateurs et vérifie qu’elle soit bien au format IPV4. 
