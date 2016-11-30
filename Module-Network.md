@@ -1,5 +1,5 @@
 # SXP
-Nous avons effectué de nombreux testes afin de mettre en place un réseau P2P pur (i.e sans serveurs), cela c’est avéré impossible dans la pratique notamment à cause du NAT qui casse la connectivité de bout en bout. Mais aussi à cause des ports fermés par défaut sur les “boxes” des FAI.
+Nous avons effectué de nombreux tests afin de mettre en place un réseau P2P pur (i.e sans serveurs), cela c’est avéré impossible dans la pratique notamment à cause du NAT qui casse la connectivité de bout en bout. Mais aussi à cause des ports fermés par défaut sur les “boxes” des FAI.
 
 
 Nous avons dû introduire une nouvelle technologie au projet, uPnP. Cette utilisation se justifie par la nécessité d’avoir des ports ouvert afin que le protocole Jxta puisse fonctionner.
