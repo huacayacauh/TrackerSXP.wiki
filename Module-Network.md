@@ -14,11 +14,6 @@ Suite à ces tests nous avons opté pour un serveur d’ip minimaliste récoltan
 L’application SXP envoie/reçoit/met à jour le fichier d’adresses ip par le biais d’une classe Tracker 
 
 
-# Tracker
-
-
-
-
 # uPnP
 Une nouvelle classe voit le jour PortOpener, elle se situe dans network.utils
 
