@@ -1,5 +1,5 @@
 # SXP 
-L’installation du logiciel SXP reste inchangée. Se reporter au Wiki pja35.
+L’installation du logiciel SXP reste inchangée. Se reporter au Wiki https://github.com/pja35/SXP/wiki/Installation .
 Afin que l’application fonctionne en dehors de la boucle locale, il est nécessaire que certains ports tcp soient ouverts, il est avéré que Jxta ne fonctionne donc pas sur des réseaux Internet fournis par de la 3G ou 4G, ainsi que dans des structures complexes et protégées telles que les réseaux universitaires. 
 
 
