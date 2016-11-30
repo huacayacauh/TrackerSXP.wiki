@@ -1,1 +1,1 @@
-Ce logiciel propose à ses utilisateurs de pouvoir poster des annonces afin d’initier des contrats d’échanges. Ce logiciel adopte une philosophie pair à pair.
+Ce logiciel propose à ses utilisateurs de pouvoir poster des annonces afin d’initier des contrats d’échanges. Celui-ci adopte une philosophie pair à pair.
