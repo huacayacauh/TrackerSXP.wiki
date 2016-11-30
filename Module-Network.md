@@ -13,6 +13,11 @@ Suite à ces tests nous avons opté pour un serveur d’ip minimaliste récoltan
 
 L’application SXP envoie/reçoit/met à jour le fichier d’adresses ip par le biais d’une classe Tracker 
 
+#Tracker
+
+Dans le package network.Tracker, une classe Tracker est implémentée.
+
+Cette classe à pour rôle de faire un appel au serveur et d’enregistrer les adresses ip des autres clients SXP. Les fichiers contenant les ip sont enregistrés dans src/main/ressources
 
 # uPnP
 Une nouvelle classe voit le jour PortOpener, elle se situe dans network.utils
