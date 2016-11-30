@@ -20,7 +20,7 @@ Dans le package network.Tracker, une classe Tracker est implémentée.
 Cette classe à pour rôle de faire un appel au serveur et d’enregistrer les adresses ip des autres clients SXP. Les fichiers contenant les ip sont enregistrés dans src/main/ressources
 
 # uPnP
-Une nouvelle classe voit le jour PortOpener, elle se situe dans network.utils
+Une nouvelle classe voit le jour: PortOpener. Elle se situe dans network.utils. Cette classe a pour but d’ouvrir et fermer les ports des boxes, pour ouvrir un port il suffit d’appeler openPort(int port) et de la même manière pour fermer un port closePort(int port). En cas de fermeture de l’application la méthode handleExit(final int port) est appelée automatiquement. Cette méthode fait un appel à closePort(int port).
 
 
 # Serveur d’IP
