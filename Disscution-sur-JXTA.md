@@ -1,13 +1,13 @@
-# Fonctionnement de JXTA
+# problématique
 
-## Introduction
+## JXTA
 JXTA est un **ensemble de protocoles**, définissant des opérations pour établir un réseau entre différents pairs.
 Ces protocoles sont **indépendant de toutes technologies**, ainsi plusieurs pairs peuvent se connecter entre eux, en ayant une implémentation de JXTA dans différents langages.<br>
 L'implémentation de **JXTA en Java s'appelle JXSE**.
 
 La communication entre les pairs s'effectue par le biais de documents XML.
 
-## Connection entre pairs & problématique
+## Connection entre pairs
 ### En local
 
 La connexion des pairs en locale est **bien supporté** par JXTA, des annonces faite en mode **broadcast** sont émises afin de trouver tous les autres pairs connecter.
