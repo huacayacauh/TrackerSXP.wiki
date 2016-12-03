@@ -35,3 +35,4 @@ Ce pair doit avoir une adresse ip publique fixe et être accessible (ie Avoir se
 ## Avec serveur
 L'utilisation du serveur permet d'avoir une ip fixe au-quelle les utilisateurs peuvent se connecter. Le serveur sert a récupérer et stocker les adresses ip des utilisateurs et a les redistribuer a tous les autre utilisateurs.
 Il y a aussi la possibilité d'utiliser plusieurs serveur interconnectés ou les adresses ip seraient dupliquée sur chacun d'eux pour garder le réseau en fonctionnement même si un ou plusieurs serveurs venaient a tomber en panne.
+
