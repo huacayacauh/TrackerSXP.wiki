@@ -10,7 +10,7 @@ La communication entre les pairs s'effectue par le biais de documents XML.
 ## Connection entre pairs & problématique
 ### En local
 
-La connexion des pairs en locale est **bien supporté** par JXTA, des annonces faite en mode **broadcast **sont émises afin de trouver tous les autres pairs connecter.
+La connexion des pairs en locale est **bien supporté** par JXTA, des annonces faite en mode **broadcast** sont émises afin de trouver tous les autres pairs connecter.
 
 ### Sur Internet
 La connexion entre pairs via Internet n'est pas une tâche aisée.<br>
@@ -38,8 +38,8 @@ Il y a aussi la possibilité d'utiliser plusieurs serveurs interconnectés, où 
 
 # Remarque
 ## Election d'un Super-peer parmi tous les pairs
-Pourquoi ne pas mettre en place un système de super-peer possédant les adresses de tous les autres pairs ?
+Pourquoi ne pas mettre en place un système de super-peer possédant les adresses de tous les autres pairs ?<br>
 De ce fait jouer le rôle de serveur pendant l'utilisation du logiciel.<br>
 Lors de l'arrêt de ce pair, délégué la tache de super-peer à un autre pair sur le réseau.<br>
-
+<br>
 Cela n'est pas possible en pratique car l'adresse du super-peer (serveur d'ip) est changeante, un nouveau client voulant rejoindre le réseau ne peut en aucun cas réussir car il ne connaît pas l'adresse du super-peer actuel.
