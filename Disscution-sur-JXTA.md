@@ -1,4 +1,4 @@
-# problématique
+# Problématique
 
 ## JXTA
 JXTA est un **ensemble de protocoles**, définissant des opérations pour établir un réseau entre différents pairs.
