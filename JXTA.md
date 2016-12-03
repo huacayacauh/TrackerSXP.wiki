@@ -10,15 +10,15 @@ La communication entre les pairs s'effectue par le biais de documents XML.
 ## Connection entre pairs & problématique
 ### En local
 
-La connexion des pairs en locale est **bien supporté **par JXTA, des annonces faite en mode **broadcast **sont émises afin de trouver tous les autres pairs connecter.
+La connexion des pairs en locale est **bien supporté** par JXTA, des annonces faite en mode **broadcast **sont émises afin de trouver tous les autres pairs connecter.
 
 ### Sur Internet
 La connexion entre pairs via Internet n'est pas une tâche aisée.<br>
-En effet, ici **le broadcast est impossible**, le seul moyen de contacter un pair est de connaître son **adresse ip** et son** numéro de port **sur lequel il écoute.<br>
+En effet, ici **le broadcast est impossible**, le seul moyen de contacter un pair est de connaître son **adresse ip** et son **numéro de port** sur lequel il écoute.<br>
 Les problèmes ne s'arrête pas là.<br>
-Dans le but de palier à la pénurie d'adresses ipv4, le mécanisme de **translation d'adresse **a été mis en place.<br>
+Dans le but de palier à la pénurie d'adresses ipv4, le mécanisme de **translation d'adresse** a été mis en place.<br>
 Cela **casse la connectivité **de bout-en-bout (pair à pair).<br>
-Il faut donc connaître l'adresse **ip publique **afin de pouvoir contacter un pair.
+Il faut donc connaître l'adresse **ip publique** afin de pouvoir contacter un pair.
 
 Pour résumé, pour établir une connexion via internet entre un pair A vers un pair B. Il faut :<br>
 - Avoir l'ip publique de B<br>
