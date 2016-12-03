@@ -3,7 +3,7 @@ Nous avons effectué de nombreux tests afin de mettre en place un réseau P2P pu
 
 
 Nous avons dû introduire une nouvelle technologie au projet, uPnP. Cette utilisation se justifie par la nécessité d’avoir des ports ouvert afin que le protocole Jxta puisse fonctionner.
-Deux nouvelle librairie sont à ajouter au dossier /libs :
+Deux nouvelles librairies sont à ajouter au dossier /libs :
 <br>teleal-common-1.0.13.jar
 <br>weupnp-0.1.2.jar
 
