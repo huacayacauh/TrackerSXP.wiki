@@ -8,7 +8,7 @@ Deux nouvelles librairies sont à ajouter au dossier /libs :
 <br>weupnp-0.1.2.jar
 
 
-Suite à ces tests nous avons opté pour un serveur d’ip minimaliste récoltant les ip des utilisateurs de SXP afin de les redistribuer à tous les clients, ainsi chaque pair est visible par les autres pairs
+Suite à ces tests nous avons opté pour un serveur d’ip minimaliste récoltant les ip des utilisateurs de SXP afin de les redistribuer à tous les clients, ainsi chaque pair est visible par les autres pairs.
 
 
 L’application SXP envoie/reçoit/met à jour le fichier d’adresses ip par le biais d’une classe Tracker 
