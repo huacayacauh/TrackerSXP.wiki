@@ -4,4 +4,4 @@ Faire en sorte que le serveur puisse communiquer les nouvelles adresses ip (des 
 
 Une solution:
 
-Sur le serveur node-js, utiliser le package socket.io, Afin que lorsqu’un nouvelle utilisateur SXP se connecte, le serveur broadcast l’adresse ip de ce dernier à tous les autres utilisateurs connectés.
+Sur le serveur node-js, utiliser le package socket.io, Afin que lorsqu’un nouvel utilisateur SXP se connecte, le serveur broadcast l’adresse ip de ce dernier à tous les autres utilisateurs connectés.
