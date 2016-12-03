@@ -18,7 +18,7 @@ En effet, ici **le broadcast est impossible**, le seul moyen de contacter un pai
 Les problèmes ne s'arrête pas là.<br>
 Dans le but de palier à la pénurie d'adresses ipv4, le mécanisme de **translation d'adresse** a été mis en place.<br>
 Cela **casse la connectivité** de bout-en-bout (pair à pair).<br>
-Il faut donc connaître l'adresse **ip publique** afin de pouvoir contacter un pair.
+Il faut donc connaître l'adresse **ip publique** (celle du router) afin de pouvoir contacter un pair.
 
 Pour résumé, pour établir une connexion via internet entre un pair A vers un pair B. Il faut :<br>
 - Avoir l'ip publique de B<br>
