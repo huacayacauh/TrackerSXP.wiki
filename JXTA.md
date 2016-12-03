@@ -28,8 +28,8 @@ Et de manière analogue si B veut répondre à une requête de A.<br>
 
 # Solutions
 ## Sans serveur
-Dans la littérature sur JXTA, il est admis au vue des problématiques décrites ci-dessus qu'il n'est pas possible de mettre en place un réseau P2P pur, une solution est apporté en introduisant un nouveau type de pair; le super peer.<br>
-
+Dans la littérature sur JXTA, il est admis au vue des problématiques décrites ci-dessus qu'il n'est pas possible de mettre en place un réseau P2P pur, une solution est apporté en introduisant un nouveau type de pair; **Le super peer**.<br>
+Ce pair doit avoir une adresse ip publique fixe et être accessible (ie Avoir ses ports d'ouvert) <br>
 
 
 ## Avec serveur
