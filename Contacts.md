@@ -1,6 +1,5 @@
-Pour nous contacter : 
-
-baptiste.blouin@etu.univ-amu.fr<br>
-antonin.boudes@etu.univ-amu.fr<br>
-aurelien.denoize@etu.univ-amu.fr<br>
-thomas.leydier@etu.univ-amu.fr<br>
+Pour nous contacter : prenom.nom@etu.univ-amu.fr<br>
+baptiste.blouin<br>
+antonin.boudes<br>
+aurelien.denoize<br>
+thomas.leydierbr>
