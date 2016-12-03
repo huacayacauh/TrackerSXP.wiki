@@ -39,7 +39,7 @@ Il y a aussi la possibilité d'utiliser plusieurs serveurs interconnectés, où 
 # Remarque
 ## Election d'un Super-peer parmi tous les pairs
 Pourquoi ne pas mettre en place un système de super-peer possédant les adresses de tous les autres pairs ?<br>
-De ce fait jouer le rôle de serveur pendant l'utilisation du logiciel.<br>
+Et de ce fait, jouer le rôle de serveur pendant l'utilisation du logiciel.<br>
 Lors de l'arrêt de ce pair, délégué la tache de super-peer à un autre pair sur le réseau.<br>
 <br>
 Cela n'est pas possible en pratique car l'adresse du super-peer (serveur d'ip) est changeante, un nouveau client voulant rejoindre le réseau ne peut en aucun cas réussir car il ne connaît pas l'adresse du super-peer actuel.
