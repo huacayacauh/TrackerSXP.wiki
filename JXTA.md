@@ -26,3 +26,10 @@ Pour résumé, pour établir une connexion via internet entre un pair A vers un 
 - Ouvrir les ports du router de B<br>
 Et de manière analogue si B veut répondre à une requête de A.<br>
 
+# Solutions
+## Sans serveur
+Dans la littérature sur JXTA, il est admis au vue des problématiques décrites ci-dessus qu'il n'est pas possible de mettre en place un réseau P2P pur, une solution est apporté en introduisant un nouveau type de pair; le super peer.<br>
+
+
+
+## Avec serveur
