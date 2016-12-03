@@ -4,8 +4,8 @@ Nous avons effectué de nombreux tests afin de mettre en place un réseau P2P pu
 
 Nous avons dû introduire une nouvelle technologie au projet, uPnP. Cette utilisation se justifie par la nécessité d’avoir des ports ouvert afin que le protocole Jxta puisse fonctionner.
 Deux nouvelle librairie sont à ajouter au dossier /libs :
-teleal-common-1.0.13.jar
-weupnp-0.1.2.jar
+\nteleal-common-1.0.13.jar
+\nweupnp-0.1.2.jar
 
 
 Suite à ces tests nous avons opté pour un serveur d’ip minimaliste récoltant les ip des utilisateurs de SXP afin de les redistribuer à tous les clients, ainsi chaque pair est visible par les autres pairs
