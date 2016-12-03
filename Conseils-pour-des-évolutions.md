@@ -1,6 +1,6 @@
 # Serveur d'IP
 
-Faire en sorte que le serveur puisse communiquer les nouvelles adresses ( des nouveaux connecté ) ip aux utilisateurs connectés.
+Faire en sorte que le serveur puisse communiquer les nouvelles adresses ip (des nouveaux connectés) aux utilisateurs connectés.
 
 Une solution:
 
