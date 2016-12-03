@@ -21,7 +21,7 @@ Et pour lancer le serveur, tapez la commande :
 _node server.js_
 
 
-# Windows
+## Windows
 il faut installer node-js ainsi que npm :
 node js et npm : https://nodejs.org/en/download/
 
