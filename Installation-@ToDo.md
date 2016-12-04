@@ -1,6 +1,11 @@
+# Prérequis
+Pour l'installation du tracker SXP il est nécessaire d'être dans un réseau dans lequel vous avais les droits administrateurs.
+Autrement dit vous devais pouvoir ouvrir certain port du router afin que le serveur puisse être contacter.
+
+
 # SXP 
 L’installation du logiciel SXP reste inchangée. Se reporter au Wiki https://github.com/pja35/SXP/wiki/Installation.<br>
-Afin que l’application fonctionne en dehors de la boucle locale, il est nécessaire que certains ports tcp soient ouverts.<br>Jxta ne fonctionne pas sur des réseaux Internet fournis par la 3G ou 4G ainsi que dans des structures complexes et protégées telles que les réseaux universitaires. 
+Afin que l’application fonctionne en dehors de la boucle locale, il est nécessaire que certains ports tcp soient ouverts.<br>Jxta ne fonctionne pas sur des réseaux Internet fournis par la 3G ou 4G ainsi que dans des structures complexes et protégées telles que les réseaux universitaires.
 
 
 # Serveur d’IP 
