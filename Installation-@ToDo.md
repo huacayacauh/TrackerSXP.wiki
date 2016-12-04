@@ -1,12 +1,18 @@
 # Prérequis
-Pour l'installation du tracker SXP il est nécessaire d'être dans un **réseau** dans lequel vous avez **les droits administrateurs**.<br>
-Autrement dit, vous devez pouvoir ouvrir certains ports du router afin que le serveur puisse être contacté.
+Pour l'installation du tracker SXP, il est nécessaire d'être dans un **réseau** dans lequel vous avez **les droits administrateurs**.<br>
+Autrement dit, vous devez pouvoir ouvrir certains ports de la box (router) afin que le serveur puisse être contacté.<br>
+Nous avons implémenté le protocole uPnP dans SXP, son rôle est d'ouvrir les ports du router automatiquement, afin de décharger l'utilisateur de cette tâche.
+Les routers active ce protocole par défault, si cela n'est pas le cas, deux possibilité s'offre à vous.<br>
+En utilisant l'interface d'administration du router :<br>
+- Activer le protocole uPnP son router
+- Ouvrir manuellement les ports du router 
+
 
 # SXP 
 L’installation du logiciel SXP reste inchangée.<br>
 Se reporter au Wiki https://github.com/pja35/SXP/wiki/Installation.<br>
 
-## SXP sur Windows 10
+### SXP sur Windows 10
 Nous avons essayer d'installer SXP sur Windows 10 comme indiqué sur le Wiki https://github.com/pja35/SXP/wiki/Installation<br>
 Mais cela n'a pas fonctionné en ce qui concerne electron
 voici comment procéder pour lancer le front-end:<br>
