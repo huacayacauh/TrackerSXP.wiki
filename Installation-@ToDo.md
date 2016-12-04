@@ -19,11 +19,10 @@ voici comment procéder pour lancer le front-end:<br>
 # Serveur d’IP 
 ## Linux (ubuntu) 
 il faut installer node-js ainsi que npm avec les commandes suivantes :
-sudo apt-get install node
-sudo apt-get install npm
-_sudo apt-get install node_
 
-_sudo apt-get install npm_
+    _sudo apt-get install node_
+
+    _sudo apt-get install npm_
 
 
 Puis dans le dossier du serveur, entrez la commande :
