@@ -4,8 +4,11 @@ Autrement dit, vous devez pouvoir ouvrir certains ports de la box (router) afin 
 Nous avons implémenté le protocole uPnP dans SXP, son rôle est d'ouvrir les ports du router automatiquement, afin de décharger l'utilisateur de cette tâche.
 Les routers active ce protocole par défault, si cela n'est pas le cas, deux possibilité s'offre à vous.<br>
 En utilisant l'interface d'administration du router :<br>
-- Activer le protocole uPnP son router
-- Ouvrir manuellement les ports du router 
+- Activer le protocole uPnP sur le router
+- Ouvrir manuellement les ports du router : 
+ - 9800
+ - 9801
+ - 97xx 
 
 
 # SXP 
