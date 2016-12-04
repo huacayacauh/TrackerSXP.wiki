@@ -6,7 +6,7 @@
 
 ## Coté SXP
 - L’application doit pouvoir demander régulièrement les adresses des autres client SXP, afin de tenir le réseau à jour.
-
+<br><br>
 # Conseils pour des évolutions
 
 ## Serveur d'IP
