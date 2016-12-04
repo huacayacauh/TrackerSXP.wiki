@@ -18,34 +18,30 @@ voici comment procéder pour lancer le front-end:<br>
 
 # Serveur d’IP 
 ## Linux (ubuntu) 
-il faut installer node-js ainsi que npm avec les commandes suivantes :
+Il faut installer node-js ainsi que npm avec les commandes suivantes :
 
-    _sudo apt-get install node_
-
-    _sudo apt-get install npm_
-
+    sudo apt-get install node
+    sudo apt-get install npm
 
 Puis dans le dossier du serveur, entrez la commande :
 
-_npm install_
+    npm install
 
 Et pour lancer le serveur, tapez la commande :
 
-_node server.js_
-
+    node server.js
 
 ## Windows
-il faut installer node-js ainsi que npm :
-node js et npm : https://nodejs.org/en/download/
+Il faut installer node-js ainsi que npm :
+Pour cela suivre le lien https://nodejs.org/en/download/
 
+Dans le dossier du serveur
+Ouvrir la console npm et faire :
 
-dans le dossier du serveur
-ouvrir la console npm et faire :
-
-_npm install_
+    npm install
  
-pour lancer le serveur faire :
+Pour lancer le serveur lancer la commande :
 
-_node server.js_
+    node server.js
 
 
