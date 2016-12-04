@@ -10,17 +10,17 @@ Se reporter au Wiki https://github.com/pja35/SXP/wiki/Installation.<br>
 Nous avons essayer d'installer SXP sur Windows 10 comme indiqué sur le Wiki https://github.com/pja35/SXP/wiki/Installation<br>
 Mais cela n'a pas fonctionné en ce qui concerne electron
 voici comment procéder pour lancer le front-end:<br>
-- Télécharger la derniere version d'electron (electron-v1.4.2-win32-x64 pour Windows 64 bit par exemple) sur https://github.com/electron/electron/releases
+- Télécharger la dernière version d'electron sur https://github.com/electron/electron/releases <br>(electron-v1.4.2-win32-x64 pour Windows 64 bit par exemple)
 - Décompresser electron dans le répertoire de votre choix
-- ouvrir ce répertoire et lancer electron.exe
-- ouvrir le répertoire du projet /src/main/js
-- il ne reste plus qu'a drag and drop le fichier main-electron.js dans l'application electron
-- le front-end doit se lancer
+- Ouvrir le répertoire et lancer electron.exe
+- Ouvrir le répertoire du projet SXP et aller dans _/src/main/js_
+- Il ne reste plus qu'à drag & drop le fichier main-electron.js dans l'application electron
 
 # Serveur d’IP 
 ## Linux (ubuntu) 
 il faut installer node-js ainsi que npm avec les commandes suivantes :
-
+sudo apt-get install node
+sudo apt-get install npm
 _sudo apt-get install node_
 
 _sudo apt-get install npm_
