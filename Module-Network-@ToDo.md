@@ -6,24 +6,29 @@ Suite à ces tests nous avons opté pour un serveur d’ip minimaliste récoltan
 
 L’application SXP envoie/reçoit/met à jour le fichier d’adresses ip par le biais d’une classe Tracker 
 
-#Tracker
-
-Le tracker de SXP est situé dans le package `network.Tracker`.<br>
-Dans package, il est implémenté une classe `Tracker`
-
 L'application SXP doit posséder les adresses ip publique des autres pairs.<br>
 Pour cela il est nécessaire quelle se connecte au serveur d'ip.<br>
 Pour pouvoir envoyer son adresse ip au serveur et récupérer les adresses des autres pairs.<br>
-
 Bien entendu, il faut avoir l'adresse du serveur.<br>
 Ces informations sont stocker dans un fichier texte de configuration `src/main/ressources/ipserveur.txt`.<br>
 On y trouvera une adresse de serveur par ligne.
 
-Cette classe à pour rôle de faire un appel au serveur et d’enregistrer les adresses ip des autres clients SXP.<br>
+#Tracker
 
-Les fichiers contenant les ip sont enregistrés dans src/main/ressources
+Le tracker de SXP est situé dans le package `network.Tracker`.<br>
+Dans ce package, il est implémenté une classe `Tracker`
 
-La méthode requete() est appelé dans network.factories.PeerFactory.createAndStartPeer(String impl, String tmpFolder, int port) 
+`Tracker` à pour rôle de faire un appel au serveur et d’enregistrer les adresses ip des autres clients SXP.<br>
+Pour cela la classe possède la méthode `requete()`.
+Cette méthode récupère l'adresse ip publique du routeur, puis lit le fichier de configuration `ipserveur.txt` afin d'y obtenir les ip des serveurs.<br>
+Une fois cela fait, elle essaye de contacter un serveur de la liste pour lui envoyer son adresse ip,<br>
+en utilisant la route `http://"ip-serveur"/request/"ip-utilisateur"`<br>
+Le serveur réponds à cette requête en envoyant la liste des ip de tous les pairs.
+Cette liste est au format `ip1;ip2;ip3;...`
+La méthode enregistre ces ip dans le fichier `src/main/ressources/ips.txt`,
+puis découpe cette liste et retourne un tableau ip.
+
+La méthode `requete()` est appelé dans `network.factories.PeerFactory.createAndStartPeer(...)`
 
 # uPnP
 
