@@ -3,7 +3,8 @@ Pour l'installation du tracker SXP il est nécessaire d'être dans un **réseau*
 Autrement dit, vous devez pouvoir ouvrir certains ports du router afin que le serveur puisse être contacté.
 
 # SXP 
-L’installation du logiciel SXP reste inchangée. Se reporter au Wiki https://github.com/pja35/SXP/wiki/Installation.<br>
+L’installation du logiciel SXP reste inchangée.<br>
+Se reporter au Wiki https://github.com/pja35/SXP/wiki/Installation.<br>
 
 # Serveur d’IP 
 ## Linux (ubuntu) 
