@@ -19,10 +19,38 @@ Chaque utilisateur doit être dans un réseau où il possède des droits adminis
 
 ## Cas d'utilisation
 
-Lancer le serveur.
+Ci dessous voici la suite d'action à effectuer:
+
+### Utilisateur A
+Lancer le serveur. <br>
+
+Lancer SXP.<br>
+Créer un compte.<br>
+S'authentifier.<br>
+
+### Utilisateur B
+
+Lancer SXP.<br>
+Créer un compte.<br>
+S'authentifier.<br>
+
+### Utilisateur A
+
+Relancer SXP.<br>
+S'authentifier.<br>
+Créer un item.<br>
+
+### Utilisateur B
+
+Rechercher l'item de A. (cela peut prendre plusieurs secondes) <br>
+Créer un autre item.<br>
+
+### Utilisateur A
+
+Rechercher l'item de B. (cela peut prendre plusieurs secondes)<br>
 
 
-
+####################################################
 Pour voir les produits des autres utilisateurs, il faut qu’un serveur soit en mis en place ou que des adresses ip d’autres utilisateurs soit stockées en local.
 
 
