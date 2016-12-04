@@ -1,4 +1,4 @@
-Sources : pratical jxta ii (page 99 - 111)
+Sources : [Pratical jxta ii](https://fr.scribd.com/doc/47538921/Practical-JXTA-II) (page 99 - 111)
 
 
 #P2PNAT
