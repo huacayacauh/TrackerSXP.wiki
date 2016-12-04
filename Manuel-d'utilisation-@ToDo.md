@@ -2,7 +2,7 @@
 
 ## Serveur
 
-Pour lancer le serveur à l'aide du terminal, se placer dans le dossier `cheminDuProjet/ServeurJxta/`.<br>
+Pour lancer le serveur, à l'aide du terminal, se placer dans le dossier `cheminDuProjet/ServeurJxta/`.<br>
 Une fois dans le bon dossier, tapez la commande:<br>
 
     node server.js
@@ -19,10 +19,11 @@ Chaque utilisateur doit être dans un réseau où il possède des droits adminis
 
 ## Cas d'utilisation
 
-Pour voir les produits des autres utilisateurs, il faut qu’un serveur soit en mis en place ou que des adresses ip d’autres utilisateurs soit stockées en local.<br>
-Il faut aussi que l’utilisateur qui crée les produits que l’on souhaite voir soit connecté et qu’il ne se soit pas déconnecté après la création des produits sinon les avertissements seront perdus.<br>
-Lors de la connexion du premier utilisateur, celui ci enverra son adresse ip au serveur mais n’en récupère aucune car le serveur n’a stocké que celle-ci.<br>
-L’utilisateur devra se reconnecter afin de mettre à jour les nouvelles adresses ip des autres clients SXP qui se sont connectés entre temps.<br>
+Pour voir les produits des autres utilisateurs, il faut qu’un serveur soit en mis en place.<br>
+Lorsqu'un utilisateur **crée un item**, **il ne doit pas se déconnecté** sinon les avertissements seront **perdus**.<br>
+
+Lors de la **connexion du premier utilisateur**, celui ci enverra son adresse ip au serveur mais n’en **récupère aucune** car le serveur n’a stocké que celle-ci.<br>
+L’utilisateur devra **se reconnecter** afin de **mettre à jour** les nouvelles adresses ip des autres clients SXP qui se sont connectés entre temps.<br>
 
 Ci dessous voici la suite d'action à effectuer:
 
