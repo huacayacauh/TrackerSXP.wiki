@@ -7,11 +7,12 @@
 ## Coté SXP
 - L’application doit pouvoir demander régulièrement les adresses des autres client SXP, afin de tenir le réseau à jour.
 <br><br>
+
 # Conseils pour des évolutions
 
 ## Serveur d'IP
 
-Faire en sorte que le serveur puisse communiquer les nouvelles adresses ip (des nouveaux connectés) aux utilisateurs connectés.
+- Faire en sorte que le serveur puisse communiquer les nouvelles adresses ip (des nouveaux connectés) aux utilisateurs connectés.
 
 Une solution:
 
