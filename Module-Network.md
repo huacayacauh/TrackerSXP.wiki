@@ -32,7 +32,7 @@ Deux nouvelles librairies ont été ajoutées au dossier `/libs` :<br>
 - `teleal-common-1.0.13.jar`
 - `weupnp-0.1.2.jar`
 
-Une nouvelle classe a été implémentée: `PortOpener`.<br>
+Une nouvelle classe a été implémentée : `PortOpener`.<br>
 Elle se situe dans le package `network.utils`.<br>
 
 Cette classe a pour but **d’ouvrir et fermer les ports** du routeur.<br>
