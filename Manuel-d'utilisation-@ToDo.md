@@ -1,3 +1,12 @@
+# Lancement des Applications
+
+## Serveur
+
+## SXP
+
+# Cas d'utilisation
+
+## Trouver un item 
 
 Pour voir les produits des autres utilisateurs, il faut qu’un serveur soit en mis en place ou que des adresses ip d’autres utilisateurs soit stockées en local.
 
