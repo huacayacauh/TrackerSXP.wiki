@@ -1,7 +1,7 @@
 # SXP
 
-L'application SXP doit posséder les adresses ip publique des autres pairs.<br>
-Pour cela il est nécessaire quelle se connecte au serveur d'ip.<br>
+L'application SXP doit posséder les adresses ip publiques des autres pairs.<br>
+Pour cela il est nécessaire qu'elle se connecte au serveur d'ip.<br>
 Pour pouvoir envoyer son adresse ip au serveur et récupérer les adresses des autres pairs.<br>
 Bien entendu, il faut avoir l'adresse du serveur.<br>
 Ces informations sont stocker dans un fichier texte de configuration `src/main/ressources/ipserveur.txt`.<br>
