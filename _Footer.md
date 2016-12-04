@@ -1,1 +1,1 @@
-![](http://images.google.fr/imgres?imgurl=http%3A%2F%2Fimg12.deviantart.net%2Fc397%2Fi%2F2008%2F162%2F5%2F0%2Fyoung_guns_paintall_team_logo_by_apbialek.jpg&imgrefurl=http%3A%2F%2Fwww.logosphere.fr%2Flogo-team%2F&h=600&w=600&tbnid=ivHgQ9_lGgquXM%3A&vet=1&docid=dXh9s0F_RPIMRM&ei=0EdEWOKVLKe-jwSTzZCwDg&tbm=isch&iact=rc&uact=3&dur=199&page=0&start=0&ndsp=12&ved=0ahUKEwjivcKG_trQAhUn34MKHZMmBOYQMwgyKAAwAA&bih=625&biw=1301)
+![](http://img12.deviantart.net/c397/i/2008/162/5/0/young_guns_paintall_team_logo_by_apbialek.jpg)
