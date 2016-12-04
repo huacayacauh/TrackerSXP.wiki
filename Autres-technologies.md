@@ -8,7 +8,7 @@ L'idée est d'avoir un pair central auquel deux pairs NAT-ed sont connectés à 
 Cette méthode repose entre autres sur le fait que les NAT accepteront une requête de communication TCP entrante sur le port utilisé pour envoyer une requête de communication TCP sortante au peer cible avant que la requête sortante ait été notifiée comme acceptée par le peer cible. Cette séquence d'événements TCP n'est pas nécessairement acceptée par tous les NAT.<br><br>
 
 ![](https://raw.githubusercontent.com/BaptisteBlouin/GL-TP1/master/p2Pna.png)
-<br>
+<br><br>
 #UPnP
 En ce qui concerne la traversée NAT, Universal Plug-and-Play est une technique par laquelle les appareils peuvent communiquer avec le routeur et leur dire de transmettre le port de trafic externe à un hôte interne dans le LAN. Les routeurs doivent supporter cette technologie pour fonctionner.<br>
 Malheureusement, cette technique n'est pas sûre et peut être utilisée par des pirates pour effectuer de nombreuses attaques. 
