@@ -6,6 +6,17 @@ Autrement dit, vous devez pouvoir ouvrir certains ports du router afin que le se
 L’installation du logiciel SXP reste inchangée.<br>
 Se reporter au Wiki https://github.com/pja35/SXP/wiki/Installation.<br>
 
+## SXP sur Windows 10
+Nous avons essayer d'installer SXP sur Windows 10 comme indiqué sur le Wiki https://github.com/pja35/SXP/wiki/Installation<br>
+Mais cela n'a pas fonctionné en ce qui concerne electron
+voici comment procéder pour lancer le front-end:<br>
+- Télécharger la derniere version d'electron (electron-v1.4.2-win32-x64 pour Windows 64 bit par exemple) sur https://github.com/electron/electron/releases
+- Décompresser electron dans le répertoire de votre choix
+- ouvrir ce répertoire et lancer electron.exe
+- ouvrir le répertoire du projet /src/main/js
+- il ne reste plus qu'a drag and drop le fichier main-electron.js dans l'application electron
+- le front-end doit se lancer
+
 # Serveur d’IP 
 ## Linux (ubuntu) 
 il faut installer node-js ainsi que npm avec les commandes suivantes :
