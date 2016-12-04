@@ -5,3 +5,6 @@ Faire en sorte que le serveur puisse communiquer les nouvelles adresses ip aux u
 
 
 L’application doit pouvoir demander régulièrement les adresses des autres client SXP, afin de tenir le réseau à jour.
+
+
+Modifier le serveur afin qu'il utilise une base de donnée a la place d'un fichier texte pour stocker les adresses ip
