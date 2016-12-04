@@ -14,7 +14,7 @@ cf. [Wiki installation](https://github.com/pja35/SXP/wiki/Installation)
 # Cas d'utilisation
 ## Prérequis
 
-Afin de pouvoir tester SXP sur Internet, il faut être au moins deux utilisateurs..<br>
+Afin de pouvoir tester SXP sur Internet, il faut être au moins deux utilisateurs.<br>
 Chaque utilisateur doit être dans un réseau où il possède des droits administrateurs (réseau domestique par exemple).
 
 ## Cas d'utilisation
