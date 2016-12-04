@@ -52,5 +52,5 @@ Créer un autre item.<br>
 
 ### Utilisateur A
 
-Rechercher l'item de B. (cela peut prendre plusieurs secondes)<br>
+Rechercher l'item de B.<br>
 
