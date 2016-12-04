@@ -5,7 +5,7 @@ Le serveur d'adresse ip a été fait avec node-js et utilise les packages :
 - `fs` pour écrire et lire dans le fichier de stockage des adresses ip
 
 Le serveur possède une route `http://"ipServeur":"port"/request/"ip"` où : 
-- ipServeur est l'adresse ip public du serveur
+- ipServeur est l'adresse ip publique du serveur
 - port est le port sur le quel le serveur va écouter (il faut qu'il soit ouvert)
 - ip est l'adresse ip du client qui appelle la route 
 
