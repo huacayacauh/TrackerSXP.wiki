@@ -10,6 +10,7 @@ L’application doit pouvoir demander régulièrement les adresses des autres cl
 Modifier le serveur afin qu'il utilise une base de donnée à la place d'un fichier texte pour stocker les adresses ip.
 
 
+
 ## Conseils pour des évolutions
 
 Serveur d'IP
