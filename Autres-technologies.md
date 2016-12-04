@@ -27,6 +27,7 @@ La technique NATBlaster a été proposée par Andrew Biggadike, Daniel Ferullo, 
 5. La traversée du NAT est établie.
 Cette méthode ne nécessite pas de spoofing de paquets. Cependant, elle utilise des séquences d'événements TCP qui ne sont pas toujours acceptées par tous les NAT.<br><br>
 
+![](https://raw.githubusercontent.com/BaptisteBlouin/GL-TP1/master/natbla.png)
 
 Sources : [Pratical jxta ii](https://fr.scribd.com/doc/47538921/Practical-JXTA-II) (page 99 - 111)
 
