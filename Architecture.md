@@ -16,7 +16,6 @@ uPnP est un protocole rependu et majoritairement implémenté dans les routeurs 
 # Serveur d’IP 
 Le serveur permet de stocker les adresses ip des utilisateurs afin de les redistribuer afin de permettre une interconnexion entre les utilisateurs de l’application.
 
-
-Les Ip des serveurs ainsi que la liste des autres clients SXP sont stockées dans le répertoire src/main/ressources sous des fichiers textes
+Les Ip des serveurs ainsi que la liste des autres clients SXP sont stockées dans le répertoire `src/main/ressources` sous des fichiers textes
 
 
