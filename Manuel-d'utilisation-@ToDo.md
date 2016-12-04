@@ -37,7 +37,7 @@ S'authentifier.<br>
 
 ### Utilisateur B
 
-ouvrir le fichier `cheminDuProjet/src/main/ressources/ipserveur.txt`<br>
+Ouvrir le fichier `cheminDuProjet/src/main/ressources/ipserveur.txt`<br>
 Ajouter l'adresse ip publique de l'utilisateur A en premiere ligne du fichier.<br>
 Lancer SXP.<br>
 Créer un compte.<br>
