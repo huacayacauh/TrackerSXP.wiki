@@ -1,10 +1,6 @@
 # SXP
 Nous avons effectué de nombreux tests afin de mettre en place un réseau P2P pur (i.e sans serveurs), cela c’est avéré impossible dans la pratique notamment à cause du NAT qui casse la connectivité de bout en bout. Mais aussi à cause des ports fermés par défaut sur les “boxes” des FAI.
 
-
-
-
-
 Suite à ces tests nous avons opté pour un serveur d’ip minimaliste récoltant les ip des utilisateurs de SXP afin de les redistribuer à tous les clients, ainsi chaque pair est visible par les autres pairs.
 
 
@@ -12,8 +8,17 @@ L’application SXP envoie/reçoit/met à jour le fichier d’adresses ip par le
 
 #Tracker
 
-Dans le package network.Tracker, une classe Tracker est implémentée.
-Cette classe à pour rôle de faire un appel au serveur et d’enregistrer les adresses ip des autres clients SXP. Les fichiers contenant les ip sont enregistrés dans src/main/ressources
+L'application SXP doit posséder les adresses ip publique des autres pairs.<br>
+Pour cela il est nécessaire quelle se connecte au serveur d'ip.<br>
+Pour pouvoir envoyer son adresse ip au serveur et récupérer les adresses des autres pairs.<br>
+Bien entendu il faut avoir l'adresse du serveur et son port d'écoute
+Ces informations sont stocker dans un fichier texte de configuration, se trouvant dans `src/main/ressources`
+
+Dans le package `network.Tracker`.<br>
+La classe `Tracker` est implémentée.<br>
+Cette classe à pour rôle de faire un appel au serveur et d’enregistrer les adresses ip des autres clients SXP.<br>
+
+Les fichiers contenant les ip sont enregistrés dans src/main/ressources
 
 La méthode requete() est appelé dans network.factories.PeerFactory.createAndStartPeer(String impl, String tmpFolder, int port) 
 
