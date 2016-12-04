@@ -8,14 +8,17 @@ L’application SXP envoie/reçoit/met à jour le fichier d’adresses ip par le
 
 #Tracker
 
+Le tracker de SXP est situé dans le package `network.Tracker`.<br>
+Dans package, il est implémenté une classe `Tracker`
+
 L'application SXP doit posséder les adresses ip publique des autres pairs.<br>
 Pour cela il est nécessaire quelle se connecte au serveur d'ip.<br>
 Pour pouvoir envoyer son adresse ip au serveur et récupérer les adresses des autres pairs.<br>
-Bien entendu il faut avoir l'adresse du serveur et son port d'écoute
-Ces informations sont stocker dans un fichier texte de configuration, se trouvant dans `src/main/ressources`
 
-Dans le package `network.Tracker`.<br>
-La classe `Tracker` est implémentée.<br>
+Bien entendu, il faut avoir l'adresse du serveur.<br>
+Ces informations sont stocker dans un fichier texte de configuration `src/main/ressources/ipserveur.txt`.<br>
+On y trouvera une adresse de serveur par ligne.
+
 Cette classe à pour rôle de faire un appel au serveur et d’enregistrer les adresses ip des autres clients SXP.<br>
 
 Les fichiers contenant les ip sont enregistrés dans src/main/ressources
