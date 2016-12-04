@@ -8,7 +8,7 @@ Un nouveau package est introduit, le package Tracker
 
 # uPnP
 
-uPnP (Universal Plug and Play) a été choisi pour automatisé l'ouverture et la fermeture des ports du routeur appartenant au réseau sur lequel un client SXP est exécuté.
+uPnP (Universal Plug and Play) a été choisi pour automatiser l'ouverture et la fermeture des ports du routeur appartenant au réseau sur lequel un client SXP est exécuté.
 
 uPnP est un protocole rependu et majoritairement implémenté dans les routeurs des FAI les plus grand publique.
 
