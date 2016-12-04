@@ -3,17 +3,17 @@ Pour l'installation du tracker SXP, il est nécessaire d'être dans un **réseau
 Autrement dit, vous devez pouvoir ouvrir certains ports de la box (routeur) afin que le serveur et SXP puissent être contactés.<br>
 ### SXP
 Nous avons implémenté le protocole **uPnP** dans SXP, son rôle est **d'ouvrir les ports** du routeur **automatiquement**, afin de décharger l'utilisateur de cette tâche.<br>
-Les routeurs active ce protocole par défaut, si cela n'est pas le cas, deux possibilité s'offre à vous.<br>
-En utilisant l'interface d'administration du router :<br>
-- Activer le protocole uPnP sur le routeur
+Les routeurs active ce protocole **par défaut**, si cela n'est pas le cas, deux possibilitées s'offre à vous.<br>
+En utilisant l'interface d'administration du routeur :<br>
+- Activer le protocole uPnP sur le routeur.
 - Ouvrir manuellement les ports du routeur : 
  - 9578
  - 9800
  - 9801
 
 ### Serveur tracker d'ip
-Le serveur nécessite que le port 3000 du router soit ouvert.<br>
-Il faut ouvrir ce port manuellement via l'interface d'administration du router.
+Le serveur nécessite d'**ouvrir le port 3000** du routeur.<br>
+Il faut **ouvrir** ce port **manuellement** via l'interface d'administration du routeur.
 
 # SXP 
 L’installation du logiciel SXP reste inchangée.<br>
