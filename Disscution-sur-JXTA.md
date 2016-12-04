@@ -10,7 +10,7 @@ La communication entre les pairs s'effectue par le biais de documents XML.
 ## Connection entre pairs
 ### En local
 
-La connexion des pairs en locale est **bien supporté** par JXTA, des annonces faite en mode **broadcast** sont émises afin de trouver tous les autres pairs connecter.
+La connexion des pairs en locale est **bien supporté** par JXTA, des annonces faite en mode **broadcast** sont émises afin de trouver tous les autres pairs connectés.
 
 ### Sur Internet
 La connexion entre pairs via Internet n'est pas une tâche aisée.<br>
