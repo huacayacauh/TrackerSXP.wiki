@@ -26,7 +26,7 @@ Lorsqu'un utilisateur **crée un item**, **il ne doit pas se déconnecté** sino
 Lors de la **connexion du premier utilisateur**, celui ci enverra son adresse ip au serveur mais n’en **récupère aucune** car le serveur n’a stocké que celle-ci.<br>
 L’utilisateur devra **se reconnecter** afin de **mettre à jour** les nouvelles adresses ip des autres clients SXP qui se sont connectés entre temps.<br>
 
-Ci-dessous voici la suite d'action à effectuer:
+Ci-dessous voici la suite d'action à effectuer :
 
 ### Utilisateur A
 Lancer le serveur. <br>
