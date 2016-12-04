@@ -1,5 +1,5 @@
 # SXP
-L'architecture globale de SXP ne change pas mise à part pour le module network.
+L'architecture globale de SXP ne change pas, mise à part pour le module network.
 
 
 Un nouveau package est introduit, le package Tracker
