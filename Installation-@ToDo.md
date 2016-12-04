@@ -1,6 +1,6 @@
 # Prérequis
 Pour l'installation du tracker SXP il est nécessaire d'être dans un réseau dans lequel vous avais les droits administrateurs.
-Autrement dit vous devais pouvoir ouvrir certain port du router afin que le serveur puisse être contacter.
+Autrement dit, vous devez pouvoir ouvrir certain port du router afin que le serveur puisse être contacté.
 
 
 # SXP 
