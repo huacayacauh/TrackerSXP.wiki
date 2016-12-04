@@ -19,6 +19,11 @@ Chaque utilisateur doit être dans un réseau où il possède des droits adminis
 
 ## Cas d'utilisation
 
+Pour voir les produits des autres utilisateurs, il faut qu’un serveur soit en mis en place ou que des adresses ip d’autres utilisateurs soit stockées en local.<br>
+Il faut aussi que l’utilisateur qui crée les produits que l’on souhaite voir soit connecté et qu’il ne se soit pas déconnecté après la création des produits sinon les avertissements seront perdus.<br>
+Lors de la connexion du premier utilisateur, celui ci enverra son adresse ip au serveur mais n’en récupère aucune car le serveur n’a stocké que celle-ci.<br>
+L’utilisateur devra se reconnecter afin de mettre à jour les nouvelles adresses ip des autres clients SXP qui se sont connectés entre temps.<br>
+
 Ci dessous voici la suite d'action à effectuer:
 
 ### Utilisateur A
@@ -49,15 +54,3 @@ Créer un autre item.<br>
 
 Rechercher l'item de B. (cela peut prendre plusieurs secondes)<br>
 
-
-####################################################
-Pour voir les produits des autres utilisateurs, il faut qu’un serveur soit en mis en place ou que des adresses ip d’autres utilisateurs soit stockées en local.
-
-
-Il faut aussi que l’utilisateur qui crée les produits que l’on souhaite voir soit connecté et qu’il ne se soit pas déconnecté après la création des produits sinon les advertisements seront perdus. 
-
-
-Lors de la connection du premier utilisateur, celui ci enverra son adresse ip au serveur mais n’en récupère aucune car le serveur n’a stocké que celle-ci.
-
-
-L’utilisateur devra se reconnecter afin de mettre à jour les nouvelles adresses ip des autres clients SXP qui se sont connectés entre temps.
