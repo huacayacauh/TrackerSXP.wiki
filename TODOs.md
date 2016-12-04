@@ -12,7 +12,7 @@ Modifier le serveur afin qu'il utilise une base de donnée à la place d'un fich
 
 ## Conseils pour des évolutions
 
-Serveur d'IP
+### Serveur d'IP
 
 Faire en sorte que le serveur puisse communiquer les nouvelles adresses ip (des nouveaux connectés) aux utilisateurs connectés.
 
