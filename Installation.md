@@ -47,7 +47,7 @@ Et pour lancer le serveur, tapez la commande :
 
 ## Windows
 Il faut installer node-js ainsi que npm :<br>
-Pour cela suivre le lien https://nodejs.org/en/download/
+Pour cela, suivre le lien https://nodejs.org/en/download/
 
 Dans le dossier du serveur
 Ouvrir la console npm et faire :
