@@ -7,7 +7,11 @@ Un nouveau package est introduit, le package Tracker
 [[https://github.com/BaptisteBlouin/SXP_Tracker/blob/master/Archi.png|alt=Archi]]
 
 # uPnP
-@ToDo
+
+uPnP (Universal Plug and Play) a été choisi pour automatisé l'ouverture et la fermeture des ports du routeur appartenant au réseau sur lequel un client SXP est exécuté.
+
+uPnP est un protocole rependu et majoritairement implémenté dans les routeurs des FAI les plus grand publique 
+
 # Serveur d’IP 
 Le serveur permet de stocker les adresses ip des utilisateurs afin de les redistribuer afin de permettre une interconnexion entre les utilisateurs de l’application.
 
