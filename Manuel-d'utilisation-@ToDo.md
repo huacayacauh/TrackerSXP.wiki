@@ -2,7 +2,7 @@
 
 ## Serveur
 
-Pour lancer le serveur, l'aide du terminal, se placer dans le dossier `cheminDuProjet/ServeurJxta/`.<br>
+Pour lancer le serveur à l'aide du terminal, se placer dans le dossier `cheminDuProjet/ServeurJxta/`.<br>
 Une fois dans le bon dossier, tapez la commande:<br>
 
     node server.js
