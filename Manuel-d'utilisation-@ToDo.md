@@ -20,6 +20,7 @@ Chaque utilisateur doit être dans un réseau où il possède des droits adminis
 ## Cas d'utilisation
 
 Pour voir les produits des autres utilisateurs, il faut qu’un serveur soit en mis en place.<br>
+
 Lorsqu'un utilisateur **crée un item**, **il ne doit pas se déconnecté** sinon les avertissements seront **perdus**.<br>
 
 Lors de la **connexion du premier utilisateur**, celui ci enverra son adresse ip au serveur mais n’en **récupère aucune** car le serveur n’a stocké que celle-ci.<br>
