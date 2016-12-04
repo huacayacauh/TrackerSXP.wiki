@@ -29,6 +29,7 @@ Ci dessous voici la suite d'action à effectuer:
 
 ### Utilisateur A
 Lancer le serveur. <br>
+Se rendre sur http://www.mon-ip.com/ et communiquer son ip à B.
 
 Lancer SXP.<br>
 Créer un compte.<br>
@@ -36,6 +37,8 @@ S'authentifier.<br>
 
 ### Utilisateur B
 
+ouvrir le fichier `cheminDuProjet/src/main/ressources/ipserveur.txt`<br>
+Ajouter l'adresse ip publique de l'utilisateur A en premiere ligne du fichier.<br>
 Lancer SXP.<br>
 Créer un compte.<br>
 S'authentifier.<br>
