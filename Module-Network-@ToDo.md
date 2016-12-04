@@ -19,14 +19,15 @@ La méthode requete() est appelé dans network.factories.PeerFactory.createAndSt
 
 # uPnP
 
-Nous avons dû introduire une nouvelle technologie au projet, uPnP.<br>
+Nous avons dû introduire une **nouvelle technologie** au projet, **uPnP**.<br>
 Cette utilisation se justifie par la nécessité d’avoir des ports ouvert afin que le protocole Jxta puisse fonctionner.<br>
-Deux nouvelles librairies sont à ajouter au dossier `/libs` :<br>
-- teleal-common-1.0.13.jar
-- weupnp-0.1.2.jar
+Deux nouvelles librairies ont été ajouter au dossier `/libs` :<br>
+- `teleal-common-1.0.13.jar`
+- `weupnp-0.1.2.jar`
 
-Une nouvelle classe voit le jour: `PortOpener`.<br>
-Elle se situe dans `network.utils`.<br>
+Une nouvelle classe a été implémenté: `PortOpener`.<br>
+Elle se situe dans le package `network.utils`.<br>
+
 Cette classe a pour but **d’ouvrir et fermer les ports** du routeur.<br>
 Pour ouvrir un port, il suffit d’appeler `openPort(int port)`.<br>
 En cas de **fermeture de l’application**, la méthode `handleExit(final int port)` est appelée,<br>
