@@ -2,9 +2,20 @@
 
 ## Serveur
 
+Pour lancer le serveur, l'aide du terminal, se placer dans le dossier `cheminDuProjet/ServeurJxta/`.<br>
+Une fois dans le bon dossier, tapez la commande:<br>
+
+    node server.js
+
 ## SXP
 
+cf. [Wiki installation](https://github.com/pja35/SXP/wiki/Installation)
+
 # Cas d'utilisation
+## Prérequis
+
+Afin de pouvoir tester SXP sur Internet, il faut être au moins deux utilisateurs..
+
 
 ## Trouver un item 
 
