@@ -1,1 +1,0 @@
-![](http://static.ipaustralia.com.au/store3/12/76/1276999.1.high.jpg)
