@@ -15,7 +15,7 @@ En utilisant l'interface d'administration du routeur :<br>
 Le serveur nécessite d'**ouvrir le port 3000** du routeur.<br>
 Il faut **ouvrir** ce port **manuellement** via l'interface d'administration du routeur.
 
-# SXP 
+# Installation SXP 
 L’installation du logiciel SXP reste inchangée.<br>
 Se reporter au [Wiki](https://github.com/pja35/SXP/wiki/Installation).<br>
 
@@ -30,7 +30,7 @@ voici comment procéder pour lancer le front-end:<br>
 - Ouvrir le répertoire du projet SXP et aller dans _/src/main/js_
 - Il ne reste plus qu'à drag & drop le fichier main-electron.js dans l'application electron
 
-# Serveur d’IP 
+# Installation Serveur d’IP 
 ## Linux (ubuntu) 
 Il faut installer node-js ainsi que npm avec les commandes suivantes :
 
