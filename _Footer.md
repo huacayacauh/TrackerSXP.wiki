@@ -1,1 +1,1 @@
-![](http://img12.deviantart.net/c397/i/2008/162/5/0/young_guns_paintall_team_logo_by_apbialek.jpg)
+![](http://www.team-tracker.es/tienda/img/logo.jpg?1350401516)
