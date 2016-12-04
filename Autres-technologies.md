@@ -1,4 +1,4 @@
-source : pratical jxta ii (page 99 - 111)
+Sources : pratical jxta ii (page 99 - 111)
 
 
 #P2PNAT
@@ -8,7 +8,7 @@ P2PNAT est une technique proposée en 2005 par Bryan Ford du Massachusetts Insti
 Technology, Pyda Srisuresh de Caymas Systems, Inc. et Dan Kegel. Il vise à créer des
 Communication entre les pairs NAT-ed.<br><br>
 L'idée est d'avoir un pair central auquel deux pairs NAT-ed sont connectés à une connexion TCP. Quand ils veulent communiquer les uns avec les autres, ils cherchent d'abord l'adresse traduite de l'autre avec l'aide du serveur pair. Ensuite, ils initient tous deux une connexion TCP vers l'autre pair en utilisant le même port qu'ils utilisaient pour se connecter au pair central et attendent jusqu'à ce que la connexion TCP soit établie avec succès.<br><br>
-Cette méthode repose entre autres sur le fait que les NAT accepteront une requête de communication TCP entrante sur le port utilisé pour envoyer une requête de communication TCP sortante au peer cible avant que la requête sortante ait été notifiée comme acceptée par le peer cible. Cette séquence d'événements TCP n'est pas nécessairement acceptée par tous les NAT.
+Cette méthode repose entre autres sur le fait que les NAT accepteront une requête de communication TCP entrante sur le port utilisé pour envoyer une requête de communication TCP sortante au peer cible avant que la requête sortante ait été notifiée comme acceptée par le peer cible. Cette séquence d'événements TCP n'est pas nécessairement acceptée par tous les NAT.<br><br>
 
 
 
@@ -17,16 +17,10 @@ En ce qui concerne la traversée NAT, Universal Plug-and-Play est une technique 
 Malheureusement, cette technique n'est pas sûre et peut être utilisée par des pirates pour effectuer de nombreuses attaques. 
 Par exemple, une application malveillante pourrait laisser le trafic indésirable entrer par le routeur.
 
-
-Nous implémentons une partie de Upnp dans SXP pour ouvrir les ports.
-
-
-
-
+Nous implémentons une partie de Upnp dans SXP pour ouvrir les ports.<br><br>
 
 
 #NATBlaster
-
 
 La technique NATBlaster a été proposée par Andrew Biggadike, Daniel Ferullo, Geoffrey Wilson, Adrian Perrig de l'Université Carnegie Mellon en 2005. Elle se présente comme ceci :<br>
 1. Deux pairs A et B derrière différents NAT sont connectés à un pair central.<br>
