@@ -1,5 +1,4 @@
 # Fonctionnement
-@TODO
 
 Le serveur d'adresse ip a était fait avec node-js et utilise les packages : 
 - express pour utiliser les routes qui seront appelées avec des requête http
