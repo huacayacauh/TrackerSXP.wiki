@@ -6,8 +6,8 @@ source : pratical jxta ii (page 99 - 111)
 
 P2PNAT est une technique proposée en 2005 par Bryan Ford du Massachusetts Institute of
 Technology, Pyda Srisuresh de Caymas Systems, Inc. et Dan Kegel. Il vise à créer des
-Communication entre les pairs NAT-ed.
-L'idée est d'avoir un pair central auquel deux pairs NAT-ed sont connectés à une connexion TCP. Quand ils veulent communiquer les uns avec les autres, ils cherchent d'abord l'adresse traduite de l'autre avec l'aide du serveur pair. Ensuite, ils initient tous deux une connexion TCP vers l'autre pair en utilisant le même port qu'ils utilisaient pour se connecter au pair central et attendent jusqu'à ce que la connexion TCP soit établie avec succès.
+Communication entre les pairs NAT-ed.<br>
+L'idée est d'avoir un pair central auquel deux pairs NAT-ed sont connectés à une connexion TCP. Quand ils veulent communiquer les uns avec les autres, ils cherchent d'abord l'adresse traduite de l'autre avec l'aide du serveur pair. Ensuite, ils initient tous deux une connexion TCP vers l'autre pair en utilisant le même port qu'ils utilisaient pour se connecter au pair central et attendent jusqu'à ce que la connexion TCP soit établie avec succès.<br>
 Cette méthode repose entre autres sur le fait que les NAT accepteront une requête de communication TCP entrante sur le port utilisé pour envoyer une requête de communication TCP sortante au peer cible avant que la requête sortante ait été notifiée comme acceptée par le peer cible. Cette séquence d'événements TCP n'est pas nécessairement acceptée par tous les NAT.
 
 
