@@ -28,11 +28,11 @@ Nous implémentons une partie de Upnp dans SXP pour ouvrir les ports.
 #NATBlaster
 
 
-La technique NATBlaster a été proposée par Andrew Biggadike, Daniel Ferullo, Geoffrey Wilson, Adrian Perrig de l'Université Carnegie Mellon en 2005. Elle se présente comme ceci:
-1. Deux pairs A et B derrière différents NAT sont connectés à un pair central.
-2. Ils initient tous deux une connexion TCP factice en définissant un TTL faible dans le premier paquet TCP (c'est-à-dire SYN). Cela crée un trou dans les NAT respectifs, mais une notification d'échec TTL est renvoyée à chaque pair émetteur.
-3. Les informations recueillies sont transmises à chaque autre pair par l'intermédiaire du pair central.
-4. Les deux pairs envoient une réponse de requête de connexion TCP acceptée à l'autre pair.
+La technique NATBlaster a été proposée par Andrew Biggadike, Daniel Ferullo, Geoffrey Wilson, Adrian Perrig de l'Université Carnegie Mellon en 2005. Elle se présente comme ceci:<br>
+1. Deux pairs A et B derrière différents NAT sont connectés à un pair central.<br>
+2. Ils initient tous deux une connexion TCP factice en définissant un TTL faible dans le premier paquet TCP (c'est-à-dire SYN). Cela crée un trou dans les NAT respectifs, mais une notification d'échec TTL est renvoyée à chaque pair émetteur.<br>
+3. Les informations recueillies sont transmises à chaque autre pair par l'intermédiaire du pair central.<br>
+4. Les deux pairs envoient une réponse de requête de connexion TCP acceptée à l'autre pair.<br>
 5. La traversée du NAT est établie.
 Cette méthode ne nécessite pas de spoofing de paquets. Cependant, elle utilise des séquences d'événements TCP qui ne sont pas toujours acceptées par tous les NAT.
 
